@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Plagiarism Detector</title>
+    <link rel="stylesheet" href="s.css">
+</head>
+<body>
+    <h1>Enhanced Plagiarism Detector</h1>
+    <div class="container">
+        <input type="file" id="file1" accept=".txt">
+        <input type="file" id="file2" accept=".txt">
+        <textarea id="text1" placeholder="Enter text 1 or upload file"></textarea>
+        <textarea id="text2" placeholder="Enter text 2 or upload file"></textarea>
+        <button onclick="checkPlagiarism()">Check Plagiarism</button>
+        <p id="result"></p>
+        <div id="highlightedText"></div>
+    </div>
+    <script src="scr.js"></script>
+</body>
+</html>
